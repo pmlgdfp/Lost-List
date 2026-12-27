@@ -6,6 +6,14 @@ Voos que perderam o sinal de radar.
 
 ![Lost List](images/lost-list.png)
 
+## Instalar e usar, em resumo
+
+1. Descarrega [`Lost-List-Setup.exe`](download/Lost-List-Setup.exe?raw=true), fecha o EuroScope e abre o instalador. Escolhe a pasta **Plugins** do pacote da tua vACC.
+2. Abre o EuroScope: **OTHER SET** > **Plug-ins...** > **Load** > **Lost-List.dll**. Na mesma janela, passa os teus ecrãs para a lista **Allowed to draw on types**.
+3. A janela aparece no radar. Escreve `.LFRLOST` e carrega em <kbd>Enter</kbd> para a fechar ou voltar a abrir.
+
+## Introdução
+
 ### O que é
 
 A **Lost List** guarda os voos que deixaram de aparecer no radar, com a hora e o último sítio.
