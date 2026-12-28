@@ -2,13 +2,15 @@
 
 Voos que perderam o sinal de radar.
 
-[English](README.md) · **Português** · [Descarregar](download) · [Manual em PDF](manual/Lost-List-Manual-PT.pdf)
+[English](README.md) · **Português** · [Descarregar](https://github.com/pmlgdfp/Lost-List/releases/latest) · [Manual em PDF](manual/Lost-List-Manual-PT.pdf)
+
+![Downloads](https://img.shields.io/github/downloads/pmlgdfp/Lost-List/total?label=downloads)
 
 ![Lost List](images/lost-list.png)
 
 ## Instalar e usar, em resumo
 
-1. Descarrega [`Lost-List-Quick.exe`](download/Lost-List-Quick.exe?raw=true), fecha o EuroScope e dá-lhe dois cliques. Ele instala tudo sozinho.
+1. Descarrega [`Lost-List-Quick.exe`](https://github.com/pmlgdfp/Lost-List/releases/latest/download/Lost-List-Quick.exe), fecha o EuroScope e dá-lhe dois cliques. Ele instala tudo sozinho.
 2. Abre o EuroScope: já está ligado.
 3. A janela aparece no radar. Escreve `.LFRLOST` e carrega em <kbd>Enter</kbd> para a fechar ou voltar a abrir.
 
@@ -33,14 +35,14 @@ A **Lost List** guarda os voos que deixaram de aparecer no radar, com a hora e o
 
 ### O que há para descarregar
 
-Está tudo na página do projeto, na pasta [`download`](download). Escolhe **um** destes ficheiros:
+Está tudo na página do projeto, nos [Releases](https://github.com/pmlgdfp/Lost-List/releases/latest). Escolhe **um** destes ficheiros:
 
 | Ficheiro | Para que serve |
 |---|---|
-| [`Lost-List-Quick.exe`](download/Lost-List-Quick.exe?raw=true) | Rápido. Dois cliques e fica pronto: encontra o EuroScope, instala e liga. Com mais dois cliques, tira. |
-| [`Lost-List-Setup.exe`](download/Lost-List-Setup.exe?raw=true) | Normal. Instalador em que escolhes a pasta. |
-| [`Lost-List.zip`](download/Lost-List.zip?raw=true) | O plugin, este manual e as licenças, para copiar à mão. |
-| [`Lost-List.dll`](download/Lost-List.dll?raw=true) | Só o plugin. |
+| [`Lost-List-Quick.exe`](https://github.com/pmlgdfp/Lost-List/releases/latest/download/Lost-List-Quick.exe) | Rápido. Dois cliques e fica pronto: encontra o EuroScope, instala e liga. Com mais dois cliques, tira. |
+| [`Lost-List-Setup.exe`](https://github.com/pmlgdfp/Lost-List/releases/latest/download/Lost-List-Setup.exe) | Normal. Instalador em que escolhes a pasta. |
+| [`Lost-List.zip`](https://github.com/pmlgdfp/Lost-List/releases/latest/download/Lost-List.zip) | O plugin, este manual e as licenças, para copiar à mão. |
+| [`Lost-List.dll`](https://github.com/pmlgdfp/Lost-List/releases/latest/download/Lost-List.dll) | Só o plugin. |
 
 ### Rápido
 

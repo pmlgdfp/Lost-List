@@ -2,13 +2,15 @@
 
 Flights that lost the radar signal.
 
-**English** · [Português](README.pt.md) · [Download](download) · [Manual in PDF](manual/Lost-List-Manual-EN.pdf)
+**English** · [Português](README.pt.md) · [Download](https://github.com/pmlgdfp/Lost-List/releases/latest) · [Manual in PDF](manual/Lost-List-Manual-EN.pdf)
+
+![Downloads](https://img.shields.io/github/downloads/pmlgdfp/Lost-List/total?label=downloads)
 
 ![Lost List](images/lost-list.png)
 
 ## Install and use, in short
 
-1. Download [`Lost-List-Quick.exe`](download/Lost-List-Quick.exe?raw=true), close EuroScope and double-click it. It installs everything by itself.
+1. Download [`Lost-List-Quick.exe`](https://github.com/pmlgdfp/Lost-List/releases/latest/download/Lost-List-Quick.exe), close EuroScope and double-click it. It installs everything by itself.
 2. Open EuroScope: it is already on.
 3. The window appears on the radar. Type `.LFRLOST` and press <kbd>Enter</kbd> to close it or open it again.
 
@@ -33,14 +35,14 @@ The **Lost List** keeps the flights that disappeared from the radar, with the ti
 
 ### What there is to download
 
-Everything is on the project page, in the folder [`download`](download). Choose **one** of these files:
+Everything is on the project page, in [Releases](https://github.com/pmlgdfp/Lost-List/releases/latest). Choose **one** of these files:
 
 | File | What it is for |
 |---|---|
-| [`Lost-List-Quick.exe`](download/Lost-List-Quick.exe?raw=true) | Quick. Double-click it and it is done: it finds EuroScope, installs the tool and switches it on. Double-click it again to take it out. |
-| [`Lost-List-Setup.exe`](download/Lost-List-Setup.exe?raw=true) | Normal. Installer where you choose the folder. |
-| [`Lost-List.zip`](download/Lost-List.zip?raw=true) | The plug-in, this manual and the licences, to copy by hand. |
-| [`Lost-List.dll`](download/Lost-List.dll?raw=true) | Only the plug-in. |
+| [`Lost-List-Quick.exe`](https://github.com/pmlgdfp/Lost-List/releases/latest/download/Lost-List-Quick.exe) | Quick. Double-click it and it is done: it finds EuroScope, installs the tool and switches it on. Double-click it again to take it out. |
+| [`Lost-List-Setup.exe`](https://github.com/pmlgdfp/Lost-List/releases/latest/download/Lost-List-Setup.exe) | Normal. Installer where you choose the folder. |
+| [`Lost-List.zip`](https://github.com/pmlgdfp/Lost-List/releases/latest/download/Lost-List.zip) | The plug-in, this manual and the licences, to copy by hand. |
+| [`Lost-List.dll`](https://github.com/pmlgdfp/Lost-List/releases/latest/download/Lost-List.dll) | Only the plug-in. |
 
 ### The quick way
 
