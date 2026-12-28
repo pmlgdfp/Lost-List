@@ -1,0 +1,4 @@
+block LOST-LIST
+lines TopSky.dll TopSkySettingsLocal.txt
+List_Lost_Auto=0
+end

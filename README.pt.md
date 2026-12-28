@@ -63,6 +63,16 @@ Está tudo na página do projeto, na pasta [`download`](download). Escolhe **um*
 1. Fecha o EuroScope.
 2. Copia **Lost-List.dll** para a pasta **Plugins** do pacote da tua vACC. Não mudes o nome do ficheiro: é o nome que diz ao plugin que parte tem de ligar.
 
+### Linhas das definições
+
+Só à mão. O rápido e o instalador já as juntam.
+
+Assim a lista **Lost** do TopSky deixa de abrir sozinha, e não ficas com duas.
+
+| Ficheiro | Onde | O que escrever |
+|---|---|---|
+| `TopSkySettingsLocal.txt` (pasta do TopSky) | No princípio | `List_Lost_Auto=0` |
+
 ### Ligar o plugin no EuroScope
 
 Só no modo normal e à mão. O rápido já faz isto.
